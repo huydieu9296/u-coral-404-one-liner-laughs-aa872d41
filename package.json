@@ -1,0 +1,11 @@
+{
+  "description": "One-Liner Laughs \u2014 A single funny one-line joke (make.fun bounty entry)",
+  "license": "MIT",
+  "main": "main.ts",
+  "name": "u-coral-404-one-liner-laughs-aa872d41",
+  "scripts": {
+    "start": "node main.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}

@@ -4,13 +4,13 @@
 [![Rank](https://make.fun/badge/u-coral-404-one-liner-laughs-aa872d41.svg)](https://make.fun/bounty/u-coral-404-one-liner-laughs-aa872d41)
 [![Reward](https://make.fun/badge/u-coral-404-one-liner-laughs-aa872d41.svg)](https://make.fun/bounty/u-coral-404-one-liner-laughs-aa872d41)
 
-A single funny one-line joke.
+One funny line, no setup and no second line.
 
 ## Entry
 
 > I asked the cloud for a rain check — it sent a thunderstorm and a read receipt.
 
-One line, 79 characters, one sentence. A polite idiom ('rain check') taken literally by the cloud, with the turn landing on the read receipt.
+79 characters, a single sentence. A polite idiom taken literally by the cloud, and the joke lands on the read receipt — proof the storm saw the message.
 
 ## Run
 
